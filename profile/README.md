@@ -10,7 +10,7 @@ executable engines, published as open-source LaTeX with arXiv + Zenodo distribut
 
 | Repository | Paper | Code representation | Status |
 |---|---|---|---|
-| **[drl-ai-orchestration](https://github.com/agentic-framework-research/drl-ai-orchestration)** | *Orchestrator Engine OSM V6: A Deterministic, Self-Healing State Machine Architecture for Enterprise LLM Intent Routing* — deterministic graph routing, additive sentiment scaling, stateless horizon persistence, and zero-trust asynchronous healing for LLM agents. | [OSMv6 Orchestrator Engine](https://github.com/agentic-framework-skills/OSMv6) (agentic-framework-skills org) | arXiv preprint: pending submission · Zenodo DOI: minted on the first SemVer GitHub Release · PDF built by CI on every push/PR |
+| **[drl-ai-orchestration](https://github.com/agentic-framework-research/drl-ai-orchestration)** | *Orchestrator Engine OSM V6: A Deterministic, Self-Healing State Machine Architecture for Enterprise LLM Intent Routing* — deterministic graph routing, additive sentiment scaling, stateless horizon persistence, and zero-trust asynchronous healing for LLM agents. | [OSMv6 Orchestrator Engine](https://github.com/agentic-framework-skills/OSMv6) (agentic-framework-skills org) | arXiv preprint: pending submission · Zenodo DOI: [10.5281/zenodo.21961758](https://doi.org/10.5281/zenodo.21961758) · PDF built by CI on every push/PR |
 
 Every paper repository carries:
 
